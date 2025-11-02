@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Ovi Jewellers — Handmade Jewellery & Accessories</title>
+<meta name="description" content="Ovi Jewellers - Handmade Jewellery by Roshani Bonde. Bhusawal. Order via WhatsApp. Order via instagram" />
+<style>
+:root{
+  --soft-blue:#eaf4fb;
+  --royal:#071033;
+  --rosegold:#d9a59a; /* soft rose-gold */
+  --muted:#6b6b6b;
+  --card:#0f1630;
+  --glass: rgba(255,255,255,0.04);
+  font-family: "Helvetica Neue", Arial, sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(180deg,#e9f5fb, #dfeff7);color:var(--royal);min-height:100vh}
+.wrapper{max-width:980px;margin:0 auto;padding:18px}
+.header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo svg{height:56px}
+.tagline{font-family:serif;font-size:14px;color:var(--muted)}
+.lang-btn{background:transparent;border:1px solid rgba(0,0,0,0.06);padding:6px 10px;border-radius:10px;cursor:pointer;color:var(--muted)}
+.hero{display:grid;grid-template-columns:1fr;gap:14px;margin-top:18px;align-items:center}
+@media(min-width:880px){.hero{grid-template-columns:1fr 420px}}
+.h-title{font-family: 'Playfair Display', serif;font-size:28px;margin:0;color:var(--royal)}
+.h-sub{color:var(--muted);margin-top:6px}
+.cta{margin-top:12px;display:flex;gap:10px;flex-wrap:wrap}
+.btn{padding:10px 14px;border-radius:10px;border:1px solid rgba(0,0,0,0.06);background:#fff;text-decoration:none;color:var(--royal);font-weight:600}
+.btn-primary{background:linear-gradient(180deg,var(--rosegold),#c98c80);color:#fff;border:none;box-shadow:0 4px 10px rgba(217,165,154,0.15)}
+.search{margin-top:12px}
+.search input{width:100%;padding:10px;border-radius:10px;border:1px solid rgba(0,0,0,0.06);background:#fff}
+.nav{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.nav a{color:var(--muted);text-decoration:none;padding:8px 10px;border-radius:8px;background:rgba(0,0,0,0.02)}
+.card{background:#fff;padding:8px;border-radius:12px;border:1px solid rgba(0,0,0,0.04)}
+.section{margin-top:22px}
+.section h2{font-family:serif;color:var(--royal);margin:0 0 10px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:700px){.grid{grid-template-columns:repeat(3,1fr)}}
+.prod-img{width:100%;height:200px;object-fit:cover;border-radius:10px}
+.gallery-img{width:100%;height:140px;object-fit:cover;border-radius:8px}
+.about-text{color:var(--muted)}
+.footer{margin-top:22px;padding:14px;border-radius:10px;background:linear-gradient(180deg, rgba(217,165,154,0.08), rgba(217,165,154,0.02));display:flex;flex-direction:column;gap:8px}
+.small{font-size:13px;color:var(--muted)}
+.tag-rose{display:inline-block;padding:6px 10px;border-radius:18px;background:rgba(217,165,154,0.14);color:var(--royal);font-weight:600}
+.handmade{color:var(--rosegold);font-family:serif;font-weight:600;margin-top:6px}
+.contact-row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.lang-switch {font-size:13px;color:var(--muted);padding-left:8px}
+.map{width:100%;height:160px;border-radius:8px;overflow:hidden;border:1px solid rgba(0,0,0,0.04)}
+/* small tweaks for mobile spacing */
+@media(max-width:420px){.h-title{font-size:22px}}
+</style>
+</head>
+<body>
+<div class="wrapper">
+  <!-- Header -->
+  <header class="header">
+    <div class="logo">
+        <div style="width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,#b86d6b,#f3a08a);display:flex;align-items:center;justify-content:center;color:white;font-weight:700">OV</div>
+      <div>
+      <!-- simple logo svg; replace with real image if available -->
+      <svg viewBox="0 0 240 60" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect width="240" height="60" rx="10" fill="none"/>
+        <text x="8" y="40" font-family="Georgia, serif" font-size="26" fill="#b86d6b">Ovi Jewellers</text>
+      </svg>
+      <div>
+        <div style="font-weight:700">Ovi Jewellers</div>
+        <div class="tagline" data-en="Handmade Jewellery & Accessories" data-mr="हँडमेड दागिने व ऍक्सेसरीज़">Handmade Jewellery & Accessories</div>
+      </div>
+    </div>
+    <div style="display:flex;align-items:center;gap:10px">
+      <div class="small">📍 Anand Nagar, Surana Building, Bhusawal</div>
+      <button id="langBtn" class="lang-btn">मराठी</button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main>
+    <section class="hero">
+      <div>
+        <h1 class="h-title" data-en="Royal touch to every creation" data-mr="प्रत्येक दागिन्यात एक राजसी स्पर्श">Royal touch to every creation</h1>
+        <p class="h-sub" data-en="Where tradition meets elegance" data-mr="जिथे परंपरा आणि सौंदर्य भेटतात">Where tradition meets elegance</p>
+
+        <div class="cta">
+          <a class="btn btn-primary" href="#collections" data-en="Explore Collection" data-mr="कलेक्शन पहा">Explore Collection</a>
+          <a class="btn" id="wa" href="https://wa.me/918378968954" target="_blank" data-en="Enquire on WhatsApp" data-mr="व्हाट्सअपवर विचारणा करा">Enquire on WhatsApp</a>
+          <a class="btn" id="insta" href="https://instagram.com/ovi__jewellers" target="_blank" data-en="Visit our Instagram" data-mr="इंस्टाग्रामवर भेट द्या"> Visit our Instagram
+</a>
+        </div>
+
+        <div class="search">
+          <input id="search" placeholder="Search by name..." />
+        </div>
+
+        <nav class="nav" aria-label="Main menu">
+          <a href="#home" data-en="Home" data-mr="होम">Home</a>
+          <a href="#about" data-en="About" data-mr="आमच्या बद्दल">About</a>
+          <a href="#collections" data-en="Collections" data-mr="कलेक्शन्स">Collections</a>
+          <a href="#gallery" data-en="Gallery" data-mr="गॅलरी">Gallery</a>
+          <a href="#shop" data-en="Shop Online" data-mr="ऑनलाइन शॉप">Shop Online</a>
+          <a href="#contact" data-en="Contact" data-mr="संपर्क">Contact</a>
+        </nav>
+      </div>
+
+      <div class="card" style="text-align:center">
+        <!-- Hero image: replace src with your first photo file e.g. photo1.jpg -->
+        <img src="photo1.jpg" alt="hero" class="prod-img" product-image style="width:300px; height:auto" onerror="this.src='D:\ovi.png'"/>
+        <div class="handmade">Handmade by Roshani Bonde</div>
+        <div class="small" style="margin-top:6px"></div>
+      </div>
+    </section>
+
+    <!-- Collections -->
+    <section id="collections" class="section">
+      <h2 data-en="Collections" data-mr="कलेक्शन्स">Collections</h2>
+      <div class="grid" id="collectionGrid">
+        <div class="card">
+          <img src="photo1.jpg" class="gallery-img" alt="p1" product-image style="width:300px; height:auto" onerror="this.src='D:\Orange Ear Ring.jfif'"/>
+          <div style="margin-top:2%"><strong data-en="Statement Earrings" data-mr="स्टेटमेंट इयर्स">Statement Earrings</strong></div>
+          <div class="small">₹500</div>
+          <div class="tag-rose">Handmade</div>
+        </div>
+        <div class="card">
+          <img src="photo2.jpg" class="gallery-img" alt="p2" product-image style="width:300px; height:auto" onerror="this.src='D:\Mirror SET.jfif'"/>
+          <div style="margin-top:8px"><strong data-en="Delicate Necklace" data-mr="नाजूक नेकलेस">Delicate Necklace</strong></div>
+          <div class="small">₹500</div>
+          <div class="tag-rose">Handmade</div>
+        </div>
+        <div class="card">
+          <img src="photo3.jpg" class="gallery-img" alt="p3" product-image style="width:300px; height:auto" onerror="this.src='D:\Photo2.jpeg'"/>
+          <div style="margin-top:8px"><strong data-en="Bridal Set" data-mr="ब्राइडल सेट">Bridal Set</strong></div>
+          <div class="small">₹45,000</div>
+          <div class="tag-rose">Handmade</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <h2 data-en="About Us" data-mr="आमच्या बद्दल">About Us</h2>
+      <div class="card">
+        <p class="about-text" data-en="Ovi Jewellers — handcrafted with love in Bhusawal. Each piece by Roshani Bonde blends traditional craft with a modern, timeless finish." data-mr="Ovi Jewellers — भुसावळमध्ये प्रेमाने बनवलेले. रोषणी बॉन्डे यांच्या प्रत्येक कलाकृतीत पारंपरिक कौशल्य आणि आधुनिक निपुणता दिसते.">
+          Ovi Jewellers — handcrafted with love in Bhusawal. Each piece by Roshani Bonde blends traditional craft with a modern, timeless finish.
+        </p>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="section">
+      <h2 data-en="Gallery" data-mr="गॅलरी">Gallery</h2>
+      <div class="grid">
+        <div class="card"><img src="photo1.jpg" class="gallery-img" product-image style="width:300px; height:auto" onerror="this.src='D:\Photo1.jpeg'"/>JHUMKAS</div>
+        <div class="card"><img src="photo2.jpg" class="gallery-img" product-image style="width:300px; height:auto" onerror="this.src='D:\Glass Mirror SEt.jfif'"/>MIRROR SET</div>
+        <div class="card"><img src="photo3.jpg" class="gallery-img" product-image style="width:300px; height:auto" onerror="this.src='D:\Kavdi Img neckless.jfif'"/>TRENDY SET</div>
+        <div class="card"><img src="photo3.jpg" class="gallery-img" product-image style="width:300px; height:auto" onerror="this.src='D:\statment Earring.jfif'"/>STAMENT</div>
+        <div class="card"><img src="photo3.jpg" class="gallery-img" product-image style="width:300px; height:auto" onerror="this.src='D:\Hair Pin.jpeg','D:\hair pin2.jpeg'"/>HAIR PIN</div>
+        <div class="card"><img src="photo3.jpg" class="gallery-img" product-image style="width:300px; height:auto" onerror="this.src='D:\hair pin2.jpeg'"/>Hair Pin</div>
+        <div class="card"><img src="photo3.jpg" class="gallery-img" product-image style="width:300px; height:auto" onerror="this.src='D:\Navratri Speacle set.jpeg'"/>Navratri Speacil SET</div>
+        <div class="card"><img src="photo3.jpg" class="gallery-img" product-image style="width:300px; height:auto" onerror="this.src='D:\Hair Pin 3.jpeg'"/>Hair Pin3</div>
+        <div class="card"><img src="photo3.jpg" class="gallery-img" product-image style="width:300px; height:auto" onerror="this.src='D:\SHELL JHUMKA.jpeg'"/>SHELL JHUMKA</div>
+      </div>
+    </section>
+
+    <!-- Shop -->
+    <section id="shop" class="section">
+      <h2 data-en="Shop Online" data-mr="ऑनलाइन शॉप">Shop Online</h2>
+      <div class="card">
+        <p data-en="To order, message us on WhatsApp. 'Buy Now' feature coming soon." data-mr="ऑर्डर करण्यासाठी कृपया आम्हाला व्हाट्सअपवर संदेश पाठवा. 'बाय नाउ' लवकरच येत आहे.">
+          To order, message us on WhatsApp. 'Buy Now' feature coming soon.
+        </p>
+        <div style="margin-top:12px">
+          <a class="btn btn-primary" href="https://wa.me/918378968954" target="_blank" data-en="Order on WhatsApp" data-mr="व्हाट्सअपवर ऑर्डर करा">Order on WhatsApp</a>
+          <span style="margin-left:10px" class="btn" data-en="Buy Now - Coming Soon" data-mr="बाय नाउ - लवकरच">Buy Now - Coming Soon</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <h2 data-en="Contact Us" data-mr="संपर्क करा">Contact Us</h2>
+      <div class="card">
+        <div class="contact-row">
+          <div>📞</div>
+          <div>
+            <div style="font-weight:700" data-en="Call / WhatsApp" data-mr="कॉल / व्हाट्सअप">Call / WhatsApp</div>
+            <div class="small">8378968954</div>
+          </div>
+        </div>
+        <div class="contact-row" style="margin-top:10px">
+          <div>📍</div>
+          <div>
+            <div style="font-weight:700" data-en="Address" data-mr="पत्ता">Address</div>
+            <div class="small" data-en="Anand Nagar, Surana Building, Jawal Jamner Road, Bhusawal" data-mr="अनंद नगर, सुरणा बिल्डिंग, जवाल जामनेर रोड, भुसावळ">Anand Nagar, Surana Building, Jawal Jamner Road, Bhusawal</div>
+          </div>
+        </div>
+        <div style="margin-top:12px" class="small">
+          Instagram: <a href="https://instagram.com/ovi__jewellers" target="_blank">@ovi__jewellers</a> · <a href="https://instagram.com/ovi.jewellers" target="_blank">@ovi.jewellers</a>
+        </div>
+
+        <div class="map" style="margin-top:12px">
+          <iframe width="100%" height="160" frameborder="0" style="border:0" src="https://www.google.com/maps?q=Anand%20Nagar%20Surana%20Building%20Jawal%20Jamner%20Road%20Bhusawal&output=embed" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap">
+      <div>
+        <div style="font-weight:700">Ovi Jewellers</div>
+        <div class="small">Handmade Jewellery & Accessories</div>
+      </div>
+      <div class="small">© Ovi Jewellers</div>
+    </div>
+  </footer>
+</div>
+
+<script>
+// language toggle (saves to localStorage)
+const LANG_KEY = 'ovi_lang';
+let lang = localStorage.getItem(LANG_KEY) || 'en';
+function setLang(l){
+  lang = l;
+  localStorage.setItem(LANG_KEY, l);
+  document.querySelectorAll('[data-en]').forEach(el=>{
+    const en = el.getAttribute('data-en');
+    const mr = el.getAttribute('data-mr') || en;
+    el.textContent = (l==='mr')? mr : en;
+  });
+  document.getElementById('langBtn').textContent = (l==='mr')? 'EN' : 'मराठी';
+}
+document.getElementById('langBtn').addEventListener('click', ()=> setLang(lang==='en'? 'mr': 'en'));
+setLang(lang);
+
+// simple search (filters collection titles)
+document.getElementById('search').addEventListener('input', function(){
+  const q = this.value.trim().toLowerCase();
+  document.querySelectorAll('#collectionGrid .card').forEach(card=>{
+    const txt = card.innerText.toLowerCase();
+    card.style.display = txt.includes(q) ? '' : 'none';
+  });
+});
+</script>
+</body>
+</html>
